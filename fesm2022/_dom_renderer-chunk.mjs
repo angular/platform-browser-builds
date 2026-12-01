@@ -1,12 +1,12 @@
 /**
- * @license Angular v22.3.0+sha-d235627
+ * @license Angular v22.3.0+sha-8d1cb46
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
 
 import { DOCUMENT, ɵgetDOM as _getDOM } from '@angular/common';
 import * as i0 from '@angular/core';
-import { Inject, Injectable, InjectionToken, ɵRuntimeError as _RuntimeError, APP_ID, CSP_NONCE, PLATFORM_ID, Optional, makeEnvironmentProviders, ViewEncapsulation, ɵSHARED_STYLES_HOST as _SHARED_STYLES_HOST, ɵTracingService as _TracingService, ɵdescribeDomNode as _describeDomNode, RendererStyleFlags2, ɵallLeavingAnimations as _allLeavingAnimations } from '@angular/core';
+import { Inject, Injectable, InjectionToken, ɵRuntimeError as _RuntimeError, NgZone, APP_ID, CSP_NONCE, PLATFORM_ID, Optional, makeEnvironmentProviders, ViewEncapsulation, ɵSHARED_STYLES_HOST as _SHARED_STYLES_HOST, ɵTracingService as _TracingService, ɵdescribeDomNode as _describeDomNode, RendererStyleFlags2, ɵallLeavingAnimations as _allLeavingAnimations } from '@angular/core';
 
 class EventManagerPlugin {
   _doc;
@@ -32,7 +32,7 @@ class DomEventsPlugin extends EventManagerPlugin {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.0+sha-d235627",
+    version: "22.3.0+sha-8d1cb46",
     ngImport: i0,
     type: DomEventsPlugin,
     deps: [{
@@ -42,14 +42,14 @@ class DomEventsPlugin extends EventManagerPlugin {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.0+sha-d235627",
+    version: "22.3.0+sha-8d1cb46",
     ngImport: i0,
     type: DomEventsPlugin
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.0+sha-d235627",
+  version: "22.3.0+sha-8d1cb46",
   ngImport: i0,
   type: DomEventsPlugin,
   decorators: [{
@@ -103,26 +103,26 @@ class EventManager {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.0+sha-d235627",
+    version: "22.3.0+sha-8d1cb46",
     ngImport: i0,
     type: EventManager,
     deps: [{
       token: EVENT_MANAGER_PLUGINS
     }, {
-      token: i0.NgZone
+      token: NgZone
     }],
     target: i0.ɵɵFactoryTarget.Injectable
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.0+sha-d235627",
+    version: "22.3.0+sha-8d1cb46",
     ngImport: i0,
     type: EventManager
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.0+sha-d235627",
+  version: "22.3.0+sha-8d1cb46",
   ngImport: i0,
   type: EventManager,
   decorators: [{
@@ -135,7 +135,7 @@ i0.ɵɵngDeclareClassMetadata({
       args: [EVENT_MANAGER_PLUGINS]
     }]
   }, {
-    type: i0.NgZone
+    type: NgZone
   }]
 });
 
@@ -272,7 +272,7 @@ class SharedStylesHost {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.0+sha-d235627",
+    version: "22.3.0+sha-8d1cb46",
     ngImport: i0,
     type: SharedStylesHost,
     deps: [{
@@ -289,14 +289,14 @@ class SharedStylesHost {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.0+sha-d235627",
+    version: "22.3.0+sha-8d1cb46",
     ngImport: i0,
     type: SharedStylesHost
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.0+sha-d235627",
+  version: "22.3.0+sha-8d1cb46",
   ngImport: i0,
   type: SharedStylesHost,
   decorators: [{
@@ -462,7 +462,7 @@ class DomRendererFactory2 {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.0+sha-d235627",
+    version: "22.3.0+sha-8d1cb46",
     ngImport: i0,
     type: DomRendererFactory2,
     deps: [{
@@ -476,7 +476,7 @@ class DomRendererFactory2 {
     }, {
       token: DOCUMENT
     }, {
-      token: i0.NgZone
+      token: NgZone
     }, {
       token: CSP_NONCE
     }, {
@@ -490,14 +490,14 @@ class DomRendererFactory2 {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.0+sha-d235627",
+    version: "22.3.0+sha-8d1cb46",
     ngImport: i0,
     type: DomRendererFactory2
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.0+sha-d235627",
+  version: "22.3.0+sha-8d1cb46",
   ngImport: i0,
   type: DomRendererFactory2,
   decorators: [{
@@ -530,7 +530,7 @@ i0.ɵɵngDeclareClassMetadata({
       args: [DOCUMENT]
     }]
   }, {
-    type: i0.NgZone
+    type: NgZone
   }, {
     type: undefined,
     decorators: [{
@@ -538,7 +538,7 @@ i0.ɵɵngDeclareClassMetadata({
       args: [CSP_NONCE]
     }]
   }, {
-    type: i0.ɵTracingService,
+    type: _TracingService,
     decorators: [{
       type: Inject,
       args: [_TracingService]

@@ -1,12 +1,12 @@
 /**
- * @license Angular v22.3.0+sha-d235627
+ * @license Angular v22.3.0+sha-8d1cb46
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
 
 import { DOCUMENT } from '@angular/common';
 import * as i0 from '@angular/core';
-import { InjectionToken, inject, Injector, ɵRuntimeError as _RuntimeError, ɵChangeDetectionScheduler as _ChangeDetectionScheduler, Injectable, ɵperformanceMarkFeature as _performanceMarkFeature, makeEnvironmentProviders, RendererFactory2, ANIMATION_MODULE_TYPE, NgZone } from '@angular/core';
+import { InjectionToken, inject, Injector, ɵRuntimeError as _RuntimeError, ɵChangeDetectionScheduler as _ChangeDetectionScheduler, RendererFactory2, NgZone, Injectable, ɵperformanceMarkFeature as _performanceMarkFeature, makeEnvironmentProviders, ANIMATION_MODULE_TYPE } from '@angular/core';
 import { disableThrowOnSyntheticProps, DomRendererFactory2 } from './_dom_renderer-chunk.mjs';
 
 const ANIMATION_PREFIX = '@';
@@ -90,7 +90,7 @@ class AsyncAnimationRendererFactory {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.0+sha-d235627",
+    version: "22.3.0+sha-8d1cb46",
     ngImport: i0,
     type: AsyncAnimationRendererFactory,
     deps: "invalid",
@@ -98,14 +98,14 @@ class AsyncAnimationRendererFactory {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.0+sha-d235627",
+    version: "22.3.0+sha-8d1cb46",
     ngImport: i0,
     type: AsyncAnimationRendererFactory
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.0+sha-d235627",
+  version: "22.3.0+sha-8d1cb46",
   ngImport: i0,
   type: AsyncAnimationRendererFactory,
   decorators: [{
@@ -114,9 +114,9 @@ i0.ɵɵngDeclareClassMetadata({
   ctorParameters: () => [{
     type: Document
   }, {
-    type: i0.RendererFactory2
+    type: RendererFactory2
   }, {
-    type: i0.NgZone
+    type: NgZone
   }, {
     type: undefined
   }, {
