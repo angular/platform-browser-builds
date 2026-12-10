@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.3.2+sha-1f8f5e8
+ * @license Angular v22.3.3+sha-82eacbd
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -90,7 +90,7 @@ class AsyncAnimationRendererFactory {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2+sha-1f8f5e8",
+    version: "22.3.3+sha-82eacbd",
     ngImport: i0,
     type: AsyncAnimationRendererFactory,
     deps: "invalid",
@@ -98,14 +98,14 @@ class AsyncAnimationRendererFactory {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.2+sha-1f8f5e8",
+    version: "22.3.3+sha-82eacbd",
     ngImport: i0,
     type: AsyncAnimationRendererFactory
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2+sha-1f8f5e8",
+  version: "22.3.3+sha-82eacbd",
   ngImport: i0,
   type: AsyncAnimationRendererFactory,
   decorators: [{
