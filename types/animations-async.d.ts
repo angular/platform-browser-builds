@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.2+sha-4854ad4
+ * @license Angular v22.4.0-next.2+sha-e78f945
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -55,7 +55,7 @@ declare class AsyncAnimationRendererFactory implements OnDestroy, RendererFactor
      * @param moduleImpl allows to provide a mock implementation (or will load the animation module)
      */
     constructor(doc: Document, delegate: RendererFactory2, zone: NgZone, animationType: 'animations' | 'noop', moduleImpl?: Promise<{
-        ɵcreateEngine: (type: "animations" | "noop", doc: Document) => _AnimationEngine;
+        ɵcreateEngine: (type: 'animations' | 'noop', doc: Document) => _AnimationEngine;
         ɵAnimationRendererFactory: typeof _AnimationRendererFactory;
     }> | undefined);
     /** @docs-private */

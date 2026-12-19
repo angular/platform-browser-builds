@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.2+sha-4854ad4
+ * @license Angular v22.4.0-next.2+sha-e78f945
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -90,7 +90,7 @@ class AsyncAnimationRendererFactory {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-4854ad4",
+    version: "22.4.0-next.2+sha-e78f945",
     ngImport: i0,
     type: AsyncAnimationRendererFactory,
     deps: "invalid",
@@ -98,14 +98,14 @@ class AsyncAnimationRendererFactory {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-4854ad4",
+    version: "22.4.0-next.2+sha-e78f945",
     ngImport: i0,
     type: AsyncAnimationRendererFactory
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-4854ad4",
+  version: "22.4.0-next.2+sha-e78f945",
   ngImport: i0,
   type: AsyncAnimationRendererFactory,
   decorators: [{
@@ -120,7 +120,7 @@ i0.ɵɵngDeclareClassMetadata({
   }, {
     type: undefined
   }, {
-    type: Promise
+    type: undefined
   }]
 });
 class DynamicDelegationRenderer {
