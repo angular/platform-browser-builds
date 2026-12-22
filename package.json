@@ -1,6 +1,6 @@
 {
   "name": "@angular/platform-browser",
-  "version": "22.3.4+sha-f98b668",
+  "version": "22.3.4+sha-98c2590",
   "description": "Angular - library for using Angular in a web browser",
   "author": "angular",
   "license": "MIT",
@@ -11,9 +11,9 @@
     "tslib": "^2.3.0"
   },
   "peerDependencies": {
-    "@angular/animations": "22.3.4+sha-f98b668",
-    "@angular/core": "22.3.4+sha-f98b668",
-    "@angular/common": "22.3.4+sha-f98b668"
+    "@angular/animations": "22.3.4+sha-98c2590",
+    "@angular/core": "22.3.4+sha-98c2590",
+    "@angular/common": "22.3.4+sha-98c2590"
   },
   "peerDependenciesMeta": {
     "@angular/animations": {
