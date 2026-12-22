@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.2+sha-cf127ef
+ * @license Angular v22.4.0-next.2+sha-1d48822
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -32,7 +32,7 @@ class DomEventsPlugin extends EventManagerPlugin {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-cf127ef",
+    version: "22.4.0-next.2+sha-1d48822",
     ngImport: i0,
     type: DomEventsPlugin,
     deps: [{
@@ -42,14 +42,14 @@ class DomEventsPlugin extends EventManagerPlugin {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-cf127ef",
+    version: "22.4.0-next.2+sha-1d48822",
     ngImport: i0,
     type: DomEventsPlugin
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-cf127ef",
+  version: "22.4.0-next.2+sha-1d48822",
   ngImport: i0,
   type: DomEventsPlugin,
   decorators: [{
@@ -103,7 +103,7 @@ class EventManager {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-cf127ef",
+    version: "22.4.0-next.2+sha-1d48822",
     ngImport: i0,
     type: EventManager,
     deps: [{
@@ -115,14 +115,14 @@ class EventManager {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-cf127ef",
+    version: "22.4.0-next.2+sha-1d48822",
     ngImport: i0,
     type: EventManager
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-cf127ef",
+  version: "22.4.0-next.2+sha-1d48822",
   ngImport: i0,
   type: EventManager,
   decorators: [{
@@ -272,7 +272,7 @@ class SharedStylesHost {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-cf127ef",
+    version: "22.4.0-next.2+sha-1d48822",
     ngImport: i0,
     type: SharedStylesHost,
     deps: [{
@@ -289,14 +289,14 @@ class SharedStylesHost {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-cf127ef",
+    version: "22.4.0-next.2+sha-1d48822",
     ngImport: i0,
     type: SharedStylesHost
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-cf127ef",
+  version: "22.4.0-next.2+sha-1d48822",
   ngImport: i0,
   type: SharedStylesHost,
   decorators: [{
@@ -462,7 +462,7 @@ class DomRendererFactory2 {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-cf127ef",
+    version: "22.4.0-next.2+sha-1d48822",
     ngImport: i0,
     type: DomRendererFactory2,
     deps: [{
@@ -490,14 +490,14 @@ class DomRendererFactory2 {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-cf127ef",
+    version: "22.4.0-next.2+sha-1d48822",
     ngImport: i0,
     type: DomRendererFactory2
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-cf127ef",
+  version: "22.4.0-next.2+sha-1d48822",
   ngImport: i0,
   type: DomRendererFactory2,
   decorators: [{
@@ -686,10 +686,11 @@ class DefaultDomRenderer2 {
   listen(target, event, callback, options) {
     (typeof ngDevMode === 'undefined' || ngDevMode) && this.throwOnSyntheticProps && checkNoSyntheticProp(event, 'listener');
     if (typeof target === 'string') {
-      target = _getDOM().getGlobalEventTarget(this.doc, target);
-      if (!target) {
+      const globalTarget = _getDOM().getGlobalEventTarget(this.doc, target);
+      if (!globalTarget) {
         throw new _RuntimeError(-5102, (typeof ngDevMode === 'undefined' || ngDevMode) && `Unsupported event target ${target} for event ${event}`);
       }
+      target = globalTarget;
     }
     let wrappedCallback = this.decoratePreventDefault(callback);
     if (this.tracingService?.wrapEventListener) {
