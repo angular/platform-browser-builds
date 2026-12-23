@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.3.4+sha-c81d33d
+ * @license Angular v22.3.4+sha-ec84667
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -32,7 +32,7 @@ class DomEventsPlugin extends EventManagerPlugin {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.4+sha-c81d33d",
+    version: "22.3.4+sha-ec84667",
     ngImport: i0,
     type: DomEventsPlugin,
     deps: [{
@@ -42,14 +42,14 @@ class DomEventsPlugin extends EventManagerPlugin {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.4+sha-c81d33d",
+    version: "22.3.4+sha-ec84667",
     ngImport: i0,
     type: DomEventsPlugin
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.4+sha-c81d33d",
+  version: "22.3.4+sha-ec84667",
   ngImport: i0,
   type: DomEventsPlugin,
   decorators: [{
@@ -103,7 +103,7 @@ class EventManager {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.4+sha-c81d33d",
+    version: "22.3.4+sha-ec84667",
     ngImport: i0,
     type: EventManager,
     deps: [{
@@ -115,14 +115,14 @@ class EventManager {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.4+sha-c81d33d",
+    version: "22.3.4+sha-ec84667",
     ngImport: i0,
     type: EventManager
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.4+sha-c81d33d",
+  version: "22.3.4+sha-ec84667",
   ngImport: i0,
   type: EventManager,
   decorators: [{
@@ -272,7 +272,7 @@ class SharedStylesHost {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.4+sha-c81d33d",
+    version: "22.3.4+sha-ec84667",
     ngImport: i0,
     type: SharedStylesHost,
     deps: [{
@@ -289,14 +289,14 @@ class SharedStylesHost {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.4+sha-c81d33d",
+    version: "22.3.4+sha-ec84667",
     ngImport: i0,
     type: SharedStylesHost
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.4+sha-c81d33d",
+  version: "22.3.4+sha-ec84667",
   ngImport: i0,
   type: SharedStylesHost,
   decorators: [{
@@ -462,7 +462,7 @@ class DomRendererFactory2 {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.4+sha-c81d33d",
+    version: "22.3.4+sha-ec84667",
     ngImport: i0,
     type: DomRendererFactory2,
     deps: [{
@@ -490,14 +490,14 @@ class DomRendererFactory2 {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.4+sha-c81d33d",
+    version: "22.3.4+sha-ec84667",
     ngImport: i0,
     type: DomRendererFactory2
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.4+sha-c81d33d",
+  version: "22.3.4+sha-ec84667",
   ngImport: i0,
   type: DomRendererFactory2,
   decorators: [{
@@ -656,10 +656,11 @@ class DefaultDomRenderer2 {
     if (isVariable) {
       style = style.replace('%NS%', this.cssVarNamespace);
     }
+    const styleDeclaration = getStyleDeclaration(el);
     if (isVariable || flags & (RendererStyleFlags2.DashCase | RendererStyleFlags2.Important)) {
-      el.style.setProperty(style, value, flags & RendererStyleFlags2.Important ? 'important' : '');
+      styleDeclaration.setProperty(style, value, flags & RendererStyleFlags2.Important ? 'important' : '');
     } else {
-      el.style[style] = value;
+      styleDeclaration[style] = value;
     }
   }
   removeStyle(el, style, flags) {
@@ -667,10 +668,11 @@ class DefaultDomRenderer2 {
     if (isVariable) {
       style = style.replace('%NS%', this.cssVarNamespace);
     }
+    const styleDeclaration = getStyleDeclaration(el);
     if (isVariable || flags & RendererStyleFlags2.DashCase) {
-      el.style.removeProperty(style);
+      styleDeclaration.removeProperty(style);
     } else {
-      el.style[style] = '';
+      styleDeclaration[style] = '';
     }
   }
   setProperty(el, name, value) {
@@ -726,6 +728,19 @@ function checkNoSyntheticProp(name, nameKind) {
 }
 function isTemplateNode(node) {
   return node.tagName === 'TEMPLATE' && node.content !== undefined;
+}
+function getStyleDeclaration(el) {
+  const style = el.style;
+  if (style != null && typeof style.setProperty === 'function') {
+    return style;
+  }
+  for (let prototype = Object.getPrototypeOf(el); prototype; prototype = Object.getPrototypeOf(prototype)) {
+    const styleGetter = Object.getOwnPropertyDescriptor(prototype, 'style')?.get;
+    if (styleGetter) {
+      return styleGetter.call(el);
+    }
+  }
+  return style;
 }
 class ShadowDomRenderer extends DefaultDomRenderer2 {
   hostEl;
